@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-fc-black: #070A0F;
+  --color-fc-navy: #071827;
+  --color-fc-stone: #2C333A;
+  --color-fc-light: #F4F7FA;
+  --color-fc-crimson: #B91C1C;
+  --color-fc-crimson-dark: #8F1515;
+  --color-fc-gold: #C9A45C;
+  --color-fc-gray: #8E9299;
+}
+
+@layer base {
+  body {
+    @apply bg-[#070A0F] text-fc-light font-sans antialiased selection:bg-fc-crimson selection:text-white;
+    background-image: url('https://www.transparenttextures.com/patterns/black-scales.png');
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-white uppercase;
+  }
+}
+
+@layer utilities {
+  .camp-card {
+    @apply bg-[#0B0F14] border border-white/5 rounded-sm relative overflow-hidden shadow-[0_8px_30px_rgba(0,0,0,0.6)];
+  }
+  
+  .camp-texture-stone {
+    @apply absolute inset-0 mix-blend-overlay opacity-30 pointer-events-none;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+  }
+  
+  .camp-texture-carbon {
+    @apply absolute inset-0 mix-blend-overlay opacity-[0.15] pointer-events-none;
+    background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+  }
+
+  .dagestan-bg {
+    @apply absolute inset-0 bg-cover bg-center;
+  }
+  
+  .fog-overlay {
+    @apply absolute inset-0 bg-gradient-to-t from-[#070A0F] via-[#070A0F]/70 to-[#070A0F]/20 mix-blend-multiply pointer-events-none;
+  }
+  
+  .stone-overlay {
+    @apply absolute inset-0 mix-blend-overlay opacity-30 pointer-events-none;
+    background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+  }
+
+  .tatami-card {
+    @apply relative border border-white/10 rounded-sm shadow-[0_10px_30px_rgba(0,0,0,0.6)] overflow-hidden;
+    background: linear-gradient(180deg, rgba(7,10,15,0.7), rgba(7,10,15,0.95)), url('https://images.unsplash.com/photo-1599058917212-97d23a79be35?auto=format&fit=crop&w=600&q=80') center/cover;
+  }
+
+  .camp-card-rich {
+    @apply relative border border-white/10 rounded-sm shadow-[0_10px_30px_rgba(0,0,0,0.8)] overflow-hidden;
+    background: linear-gradient(180deg, rgba(7,10,15,0.6), rgba(7,10,15,0.95)), url('https://images.unsplash.com/photo-1526676537331-7927c65f964d?auto=format&fit=crop&w=600&q=80') center/cover;
+  }
+  
+  .wrestling-panel {
+    @apply relative border border-white/10 rounded-sm shadow-[0_10px_30px_rgba(0,0,0,0.8)] overflow-hidden;
+    background: linear-gradient(180deg, rgba(7,10,15,0.65), rgba(7,10,15,0.95)), url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=600&q=80') center/cover;
+  }
+
+  .crimson-glow {
+    box-shadow: 0 0 20px rgba(185,28,28,0.4);
+  }
+  
+  .cold-vignette {
+    @apply absolute inset-0 pointer-events-none;
+    box-shadow: inset 0 0 100px rgba(0,0,0,0.9);
+  }
+  
+  .metal-border {
+    @apply border border-[#8e9299]/30;
+  }
+}
+
+/* Custom scrollbar for web */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-fc-gray;
+}

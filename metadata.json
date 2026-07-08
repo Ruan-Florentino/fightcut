@@ -1,0 +1,8 @@
+{
+  "name": "FightCut",
+  "description": "FightCut is a premium digital camp for combat sports athletes to manage weight cutting, diet, cardio, and training progression safely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
